@@ -23,7 +23,10 @@ class Producto{
 
     public function getId(){
         return $this -> id;
+    }
 
+    public function getFabricante(){
+        return $this -> fabricante
     }
 
     public function setFabricante($newFab){

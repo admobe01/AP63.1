@@ -4,7 +4,7 @@ require_once "autoload.php";
 $gestor = new CentroComercial();
 //Agregamos 50 productos
 for ($i=1;$i<=50;$i++){
-    $producto = new Objetos($i, "producto$i", $i*10);
+    $producto = new Producto($i, "producto$i", $i*10);
     $gestor->agregar($producto);
 }
 
@@ -45,7 +45,7 @@ $productos = $gestor->listar();
     <tr>
         <td><?= $p->getId() ?></td>
         <td><?= $p->getNombre() ?></td>
-        <td><?= $p->getPrecio() ?></td>
+        <td><?= $p->getFabricante() ?></td>
     </tr>
     <?php endforeach; ?>
 </table>
